@@ -8,11 +8,11 @@ bot = commands.Bot(command_prefix='$', intents=intents)
 
 @bot.event
 async def on_ready():
-    print(f'We have logged in as {bot.user}')
+    print(f'Fizemos login como {bot.user}')
 
 @bot.command()
 async def hello(ctx):
-    await ctx.send(f'Hi! I am a bot {bot.user}!')
+    await ctx.send(f'Olá! Eu sou um bot {bot.user}!')
 
 @bot.command()
 async def heh(ctx, count_heh = 5):
